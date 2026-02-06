@@ -4,7 +4,7 @@ Sou um desenvolvedor apaixonado por tecnologia, com um background sólido em ele
 
 🎓 **Formação & Background**
 * 🎓 **Técnico em Desenvolvimento de Sistemas:** Cursando pelo **SENAI**, onde aprofundo meus conhecimentos em engenharia de software e desenvolvimento prático.
-* ⚡ **Técnico em Eletrônica:** Minha jornada começou no hardware, onde desenvolvi uma base forte em lógica de programação e linguagens de baixo nível como **C/C++**.
+* ⚡ **Técnico em Eletrônica:** Minha jornada começou no hardware, onde desenvolvi uma base forte em lógica de programação e linguagens como **C/C++**.
 * 📚 **Estudante Universitário:** Atualmente cursando o ensino superior e aprimorando meus conhecimentos em arquitetura de sistemas.
 
 💻 **O que tenho feito ultimamente**
